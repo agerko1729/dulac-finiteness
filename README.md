@@ -7,7 +7,7 @@ finitely many limit cycles. The main theorem is
 degrees, singularities, or behaviour at infinity. It gives no uniform
 bound in terms of degree.
 
-**Manuscript** · [Abstract, build instructions and guide to the current numbering](manuscript/README.md) · [Full LaTeX source](manuscript/paper.tex)
+**Manuscript** · [Read the PDF](manuscript/paper.pdf) · [LaTeX source](manuscript/paper.tex) · [Abstract, build instructions and proof guide](manuscript/README.md)
 
 ```lean
 import Dulac

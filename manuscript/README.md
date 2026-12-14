@@ -1,6 +1,6 @@
 # Dulac finiteness through recovery on winding domains
 
-[Full manuscript source](paper.tex) · [Download the LaTeX file](https://raw.githubusercontent.com/agerko1729/dulac-finiteness/main/manuscript/paper.tex)
+[Read the PDF](paper.pdf) · [Download the PDF](https://raw.githubusercontent.com/agerko1729/dulac-finiteness/main/manuscript/paper.pdf) · [Full LaTeX source](paper.tex)
 
 ## Abstract
 
