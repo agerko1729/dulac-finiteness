@@ -7,6 +7,8 @@ finitely many limit cycles. The main theorem is
 degrees, singularities, or behaviour at infinity. It gives no uniform
 bound in terms of degree.
 
+**Manuscript** · [Abstract, build instructions and guide to the current numbering](manuscript/README.md) · [Full LaTeX source](manuscript/paper.tex)
+
 ```lean
 import Dulac
 
@@ -42,8 +44,7 @@ lake env lean examples/Hausdorff.lean
 ```
 
 The first command obtains precompiled mathlib dependencies. It can be
-omitted if they are already available. No H(2) checkout is needed to
-build the library.
+omitted if they are already available. The proof builds independently of other projects by the maintainer.
 
 [Audit.lean](scripts/Audit.lean) independently spells out the
 proposition using only mathlib definitions, proves that it agrees
@@ -90,26 +91,26 @@ for the comparison and provenance.
 ## What is formalized
 
 The main theorem is the polynomial case of the classical finiteness
-theorem of Écalle and Ilyashenko. The proof guides refer to a private
-219-page manuscript dated September 2026, Theorem 1.1 on page 3.
-Section numbers refer to that version alone. The draft has no public
-location. Readers without the PDF cannot independently confirm its
-contents or the correspondence described below. The Lean statement
-and proof can be checked without the manuscript.
+theorem of Écalle and Ilyashenko. The [public manuscript](manuscript/README.md)
+states it as Theorem 1.1 on page 2. Appendix D compares the written and
+formal proofs. Both rule out accumulating isolated fixed points of a finite
+composition of local passages. They differ in the construction of the
+passages, recovery of coefficients and the geometric argument.
 
-The proof follows the manuscript's reduction to nonoscillation of a
-finite composition of actual analytic passage maps. Several intermediate
-proofs use different arguments. The guides identify the main declarations
-and the departures from the manuscript.
+The proof at [`a907dbd`](https://github.com/agerko1729/dulac-finiteness/tree/a907dbd98ab35dcbb78eade4029bd3110484548b)
+cites a private September 2026 draft of 219 pages, Theorem 1.1 on page 3.
+The public text is a later revision. The source comments, guides below
+and `formalization.yaml` retain the reference to the earlier draft.
+The checked Lean proof is unchanged.
 
-| Manuscript | Proof in Lean |
-| --- | --- |
-| §§7–8 | [Trajectories, graphs and return words](docs/Dynamics.md) |
-| §7 | [Compactification and termination of polynomial blow-ups](docs/Resolution.md) |
-| §§2, 5 | [Saddle and saddle-node transitions](docs/Passages.md) |
-| §2 and Appendix C | [Direct sectorial normalization](docs/Normalization.md) |
-| §3 | [Recovery on winding domains by the maximum principle](docs/Recovery.md) |
-| §§4, 6 | [Chamber functions, separated scales and the sign of a word](docs/Words.md) |
+| Public revision | Earlier draft | Proof in Lean |
+| --- | --- | --- |
+| §§7–8 | §§7–8 | [Trajectories, graphs and return words](docs/Dynamics.md) |
+| §7 | §7 | [Compactification and termination of polynomial blow-ups](docs/Resolution.md) |
+| §§4–5 | §§2, 5 | [Saddle and saddle-node transitions](docs/Passages.md) |
+| §4 and Appendix C | §2 and Appendix C | [Direct sectorial normalization](docs/Normalization.md) |
+| §2 and Appendix E | §3 | [Recovery on winding domains by the maximum principle](docs/Recovery.md) |
+| §§3, 6 | §§4, 6 | [Chamber functions, separated scales and the sign of a word](docs/Words.md) |
 
 The scope is a complete proof of the finiteness theorem. The manuscript's
 independent examples and auxiliary results unused by this proof, including
@@ -130,3 +131,8 @@ that scope.
   FourCycles and recovers the bound of four for quadratic fields. This
   optional test requires the separate H(2) library. The finiteness proof
   is independent of the quadratic bound.
+
+## Licence
+
+The [0BSD licence](LICENSE) covers the software in this repository.
+It does not apply to the manuscript text or figures.

@@ -1,0 +1,167 @@
+file,line,citations_in_Lean,citations_in_manuscript,LaTeX_labels
+Dulac/AffineZeros.lean,12,Lemma 7.2,Lemma 7.2,lem:projective-saturation
+Dulac/Algebra/AnalyticFamily.lean,14,(4.13),(3.15),eq:base-point
+Dulac/Algebra/Basic.lean,23,Definition 4.16,Definition 3.31,def:chamber-algebra
+Dulac/Algebra/Basic.lean,99,(4.47),(3.52),eq:separation
+Dulac/Algebra/Chamber.lean,11,Definition 4.16,Definition 3.31,def:chamber-algebra
+Dulac/Algebra/Chamber.lean,157,Lemma 4.18(a),Lemma 3.38(a),lem:leading-value
+Dulac/Algebra/Chamber.lean,161,Lemma 4.18(b),Lemma 3.38(b),lem:leading-value
+Dulac/Algebra/Chamber.lean,168,Lemma 4.18(c),Lemma 3.38(c),lem:leading-value
+Dulac/Algebra/ChamberDivision.lean,13,Corollary 4.7,Corollary 3.14,cor:coordinate-division
+Dulac/Algebra/ChamberDivision.lean,102,Corollary 4.7,Corollary 3.14,cor:coordinate-division
+Dulac/Algebra/Collection.lean,8,(4.31),(3.31),eq:monomial-series
+Dulac/Algebra/Collection.lean,89,Proposition 4.9,Proposition 3.16,prop:monomial-substitution
+Dulac/Algebra/Convolution.lean,9,Theorem 4.6,Theorem 3.13,thm:multivariate-recovery
+Dulac/Algebra/CurveAnalytic.lean,14,Lemma 4.3,Lemma 3.7,lem:independent-coefficients
+Dulac/Algebra/Cutoffs.lean,28,(4.16),(3.21),eq:regrouping
+Dulac/Algebra/Domains.lean,10,(4.5),(3.7),eq:product-core
+Dulac/Algebra/Domains.lean,61,(4.5),(3.7),eq:product-core
+Dulac/Algebra/Domains.lean,87,(4.5),(3.7),eq:product-core
+Dulac/Algebra/Domains.lean,142,Lemma 4.15,Lemma 3.30,lem:boxes
+Dulac/Algebra/Family.lean,11,(4.9),(3.10),eq:family-sum
+Dulac/Algebra/Family.lean,15,(4.11)–(4.12),(3.13)–(3.14),eq:face-estimate / eq:extracted-family
+Dulac/Algebra/Family.lean,54,(4.5)–(4.6),(3.7)–(3.8),eq:product-core / eq:weight-maximum
+Dulac/Algebra/FamilyCoeffs.lean,67,(4.12),(3.14),eq:extracted-family
+Dulac/Algebra/FamilyLeading.lean,12,Theorem 4.6 / Lemma 4.18,Theorem 3.13 / Lemma 3.38,thm:multivariate-recovery / lem:leading-value
+Dulac/Algebra/FamilyLeading.lean,46,Lemma 4.18 / (4.9),Lemma 3.37 / (3.10),lem:extraction-chain / eq:family-sum
+Dulac/Algebra/FamilyLeading.lean,65,Lemma 4.18(a),Lemma 3.38(a),lem:leading-value
+Dulac/Algebra/FamilyLeading.lean,77,Lemma 4.18(b),Lemma 3.38(b),lem:leading-value
+Dulac/Algebra/FamilySlice.lean,33,(4.25),(3.24),eq:slice-domain
+Dulac/Algebra/Height.lean,8,(4.1)–(4.3) / (4.8),(3.1)–(3.3) / (3.5),eq:right-domain / eq:height-relation / eq:height-monotonicity
+Dulac/Algebra/Identity.lean,12,Theorem 4.6 / Definition 4.16,Theorem 3.13 / Lemma 3.32,thm:multivariate-recovery / lem:chamber-overlap
+Dulac/Algebra/Implicit.lean,8,Proposition 4.14,Proposition 3.29,prop:analytic-operations
+Dulac/Algebra/Independent.lean,14,Lemma 4.3,Lemma 3.7,lem:independent-coefficients
+Dulac/Algebra/Leading.lean,8,Lemma 4.18,Lemma 3.38,lem:leading-value
+Dulac/Algebra/Leading.lean,71,(4.46)–(4.48),(3.52)–(3.54),eq:separation / eq:leading-value
+Dulac/Algebra/Monomial.lean,10,Proposition 4.9,Proposition 3.16,prop:monomial-substitution
+Dulac/Algebra/Monomial.lean,11,Lemma 4.17,Lemma 3.35,lem:chamber-preservation
+Dulac/Algebra/Monomial.lean,62,(4.30),(3.29),eq:monomial-chart
+Dulac/Algebra/Monomial.lean,85,(4.30),(3.29),eq:monomial-chart
+Dulac/Algebra/ProductLeading.lean,11,Lemma 4.18,Lemma 3.38,lem:leading-value
+Dulac/Algebra/ProductLeading.lean,85,Theorem 4.6,Theorem 3.13,thm:multivariate-recovery
+Dulac/Algebra/ProductLeading.lean,94,Lemma 4.18(b),Lemma 3.38(b),lem:leading-value
+Dulac/Algebra/Projection.lean,82,(4.25),(3.24),eq:slice-domain
+Dulac/Algebra/Pullback.lean,11,(4.30),(3.29),eq:monomial-chart
+Dulac/Algebra/Pullback.lean,13,Proposition 4.9,Proposition 3.16,prop:monomial-substitution
+Dulac/Algebra/Pullback.lean,60,(4.28)–(4.32),(3.27)–(3.30),eq:winding-transport / eq:order-transport
+Dulac/Algebra/Restriction.lean,10,§4.1,§3.1,sec:coefficients-heights-domains-banach-algebra
+Dulac/Algebra/Slices.lean,10,Theorem 4.6,Theorem 3.13,thm:multivariate-recovery
+Dulac/Algebra/Slices.lean,136,Lemma 4.18,Lemma 3.37,lem:extraction-chain
+Dulac/Algebra/SmallCost.lean,10,Lemma 4.12,Lemma 3.22,lem:parameter-smallness
+Dulac/Algebra/SummandDomains.lean,9,(4.5)–(4.7),(3.7)–(3.9),eq:product-core / eq:domain-chain
+Dulac/Algebra/SummandDomains.lean,145,(4.7),(3.9),eq:domain-chain
+Dulac/Algebra/SummandDomains.lean,157,§4.1,§3.1,sec:coefficients-heights-domains-banach-algebra
+Dulac/Algebra/Target.lean,8,Proposition 4.9,Proposition 3.16,prop:monomial-substitution
+Dulac/Algebra/Transport.lean,8,Lemma 4.8,Lemma 3.15,lem:winding-transport
+Dulac/Algebra/Transport.lean,83,(4.29),(3.28),eq:height-transport
+Dulac/Algebra/UniformTail.lean,39,Lemma 4.5,Lemma 3.12,lem:full-cutoffs
+Dulac/Algebra/Uniqueness.lean,10,Lemma 4.17,Lemma 3.34,lem:chamber-coefficients
+Dulac/Algebra/UnitEvaluation.lean,8,(6.12),(6.13),eq:unit-argument
+Dulac/Dynamics/AnalyticReturn.lean,11,§8,§8,sec:limits
+Dulac/Dynamics/Circle.lean,10,Section 8.1,Section 8.1,sec:limits-nested-cycles-transverse-arcs
+Dulac/Dynamics/CycleLimit.lean,10,"Lemmas 7.6, 8.2 and 8.9","Lemmas 7.7, 8.4 and 8.14",lem:hausdorff-limits / lem:one-crossing / lem:elementary-limit
+Dulac/Dynamics/Edges.lean,10,Lemma 8.9,Lemma 8.14,lem:elementary-limit
+Dulac/Dynamics/Equator.lean,9,Lemma 7.7,Lemma 7.8,lem:equator
+Dulac/Dynamics/Graph.lean,8,Lemma 8.9,Lemmas 8.13 and 8.14,lem:simple-limits / lem:elementary-limit
+Dulac/Dynamics/Graph.lean,36,Lemma 8.9,Lemma 8.14,lem:elementary-limit
+Dulac/Dynamics/Graph.lean,189,Lemma 8.9,Lemmas 8.13 and 8.14,lem:simple-limits / lem:elementary-limit
+Dulac/Dynamics/Hausdorff.lean,10,Lemma 7.6,Lemma 7.7,lem:hausdorff-limits
+Dulac/Dynamics/Nontrapping.lean,9,Lemma 8.9,Lemmas 8.13 and 8.14,lem:simple-limits / lem:elementary-limit
+Dulac/Dynamics/PlanarCrossing.lean,9,Lemma 8.2(i),Lemma 8.4(i),lem:one-crossing
+Dulac/Dynamics/SurfaceGraph.lean,10,Lemma 8.9,Lemma 8.14,lem:elementary-limit
+Dulac/Dynamics/Transverse.lean,8,Lemma 8.2(ii)–(iii),Lemma 8.4(ii)–(iii),lem:one-crossing
+Dulac/Dynamics/Transverse.lean,107,Lemma 8.2(ii),Lemma 8.4(ii),lem:one-crossing
+Dulac/Dynamics/Transverse.lean,126,Lemma 8.2(iii),Lemma 8.4(iii),lem:one-crossing
+Dulac/Dynamics/Turning.lean,14,Section 8.1,Section 8.1,sec:limits-nested-cycles-transverse-arcs
+Dulac/Dynamics/VertexDiscs.lean,10,Lemma 8.12,Lemma 8.16,lem:vertex-discs
+Dulac/Finiteness.lean,22,Theorem 1.1,Theorem 1.1,thm:dulac
+Dulac/Geometry/Accumulation.lean,11,§§7–8.1,§§7–8.1,sec:compactification / sec:limits-nested-cycles-transverse-arcs
+Dulac/Geometry/Charts.lean,8,Proposition 7.5(ii)–(iv),Proposition 7.6(ii)–(iv),prop:compactification
+Dulac/Geometry/Compactification.lean,9,Proposition 7.5(v),Proposition 7.6(v),prop:compactification
+Dulac/Geometry/Compactification.lean,98,Theorem 1.1,Theorem 1.1,thm:dulac
+Dulac/Geometry/Family.lean,8,§8.1,§8.1,sec:limits-nested-cycles-transverse-arcs
+Dulac/Geometry/Form.lean,9,§7.1,§7.1,sec:compactification-removing-common-factors
+Dulac/Geometry/Jordan.lean,9,§8.1,§8.1,sec:limits-nested-cycles-transverse-arcs
+Dulac/Geometry/Lift.lean,14,§7.1,§7.1,sec:compactification-removing-common-factors
+Dulac/Geometry/Nesting.lean,10,§8.1,§8.1,sec:limits-nested-cycles-transverse-arcs
+Dulac/Geometry/Nesting.lean,122,§8.1,§8.1,sec:limits-nested-cycles-transverse-arcs
+Dulac/Geometry/Projection.lean,12,Proposition 7.5(ii),Proposition 7.6(ii),prop:compactification
+Dulac/Geometry/Projection.lean,15,(7.8),(7.8),eq:projection-z
+Dulac/Geometry/Projective.lean,10,Lemma 7.2,Lemma 7.2,lem:projective-saturation
+Dulac/Geometry/Sphere.lean,10,Proposition 7.5(i),Proposition 7.6(i),prop:compactification
+Dulac/Geometry/Sphere.lean,33,(7.12),(7.12),eq:angular-relation
+Dulac/Geometry/Sphere.lean,93,(7.6),(7.6),eq:sphere-field
+Dulac/Recovery/Asymptotics.lean,13,Theorem 3.13,Theorem 2.18,thm:scalar-recovery
+Dulac/Recovery/Asymptotics.lean,121,Theorem 3.13(i),Theorem 2.18(i),thm:scalar-recovery
+Dulac/Recovery/Division.lean,10,Lemma 3.6,Lemma 2.9,lem:core-division
+Dulac/Recovery/Division.lean,78,(3.15),(2.15),eq:core-quotient
+Dulac/Recovery/ExactDivision.lean,120,Lemma 3.6,Lemma 2.9,lem:core-division
+Dulac/Recovery/Expansion.lean,14,Definition 3.2,Definition 2.3,def:power-closure
+Dulac/Recovery/Expansion.lean,44,Definition 3.2,Definition 2.3,def:power-closure
+Dulac/Recovery/Expansion.lean,109,(3.4),(2.9),eq:coefficient-bound
+Dulac/Recovery/Grid.lean,15,(3.3),(2.3),eq:grid
+Dulac/Recovery/Grid.lean,63,(3.3),(2.3),eq:grid
+Dulac/Recovery/GridShift.lean,23,Lemma 3.6,Lemma 2.9,lem:core-division
+Dulac/Recovery/Injectivity.lean,127,Lemma 3.3,Lemma 2.5,lem:core-recovery
+Dulac/Recovery/Maximum.lean,13,Lemma 3.3,Lemma 2.4,lem:density
+Dulac/Recovery/Presentation.lean,11,Definition 3.7,Definition 2.11,def:weighted-series
+Dulac/Recovery/Presentation.lean,79,(3.19),(2.21),eq:collected-estimate
+Dulac/Recovery/Product.lean,98,Lemma 3.3,Lemma 2.5,lem:core-recovery
+Dulac/Recovery/Quasianalytic.lean,11,Theorem 3.13,Theorem 2.18,thm:scalar-recovery
+Dulac/Recovery/Quasianalytic.lean,103,Theorem 3.13(ii),Theorem 2.18(ii),thm:scalar-recovery
+Dulac/Recovery/Restriction.lean,11,(3.42),(2.44),eq:restriction-data
+Dulac/Recovery/Restriction.lean,22,(3.42),(2.44),eq:restriction-data
+Dulac/Recovery/Shrinking.lean,21,Definition 3.7,Definition 2.11,def:weighted-series
+Dulac/Recovery/Shrinking.lean,49,(3.16),(2.18),eq:summand-domain
+Dulac/Recovery/Trace.lean,58,Lemma 3.3,Lemma 2.5,lem:core-recovery
+Dulac/Recovery/WeightedProduct.lean,15,Theorem 3.13(iv),Theorem 2.18(iv),thm:scalar-recovery
+Dulac/Recovery/Winding.lean,12,Definition 3.1,Definition 2.1,def:cores
+Dulac/Recovery/Winding.lean,35,(3.1),(2.1),eq:winding-core
+Dulac/Recovery/Winding.lean,39,(3.1),(2.1),eq:winding-core
+Dulac/Recovery/Winding.lean,75,(3.2),(2.2),eq:core-bound
+Dulac/Reduction.lean,12,§8.5,§8.6,sec:limits-proof-theorem
+Dulac/Resolution/Blowup.lean,10,§7.3,§7.3,sec:compactification-resolving-real-singularities
+Dulac/ReturnMap/Alphabet.lean,9,Definition 6.1,Definition 6.1,def:words
+Dulac/ReturnMap/Alphabet.lean,60,(2.29),(4.81),eq:node-germ
+Dulac/ReturnMap/BracketRate.lean,7,Lemma 6.23,Lemma 6.30,lem:matched-actions
+Dulac/ReturnMap/Displacement.lean,9,(6.34),(6.35),eq:displacement-numerator
+Dulac/ReturnMap/Displacement.lean,20,(6.34),(6.35),eq:displacement-numerator
+Dulac/ReturnMap/Displacement.lean,55,(6.34) / Definition 4.16,(6.35) / Definition 3.31,eq:displacement-numerator / def:chamber-algebra
+Dulac/ReturnMap/Endpoint.lean,11,§6.4 / §8.5,§6.8 / §8.6,sec:words-all-height-patterns / sec:limits-proof-theorem
+Dulac/ReturnMap/Grammar.lean,7,Lemma 6.21,Lemma 6.28,lem:matching
+Dulac/ReturnMap/Height.lean,13,Theorem 6.31,Theorem 6.39,thm:trichotomy
+Dulac/ReturnMap/LateralLog.lean,8,(6.32),(6.23),eq:action-equation
+Dulac/ReturnMap/Rates.lean,8,§6.4,§6.8,sec:words-all-height-patterns
+Dulac/ReturnMap/Realization.lean,8,Theorems 6.28 and 6.31,Theorems 6.34 and 6.39,thm:balanced-realization / thm:trichotomy
+Dulac/ReturnMap/Word.lean,9,§6.4,§6.8,sec:words-all-height-patterns
+Dulac/ReturnMap/Word.lean,11,Definition 6.1,Definition 6.1,def:words
+Dulac/ReturnMap/Word.lean,133,Theorem 6.31 / (6.34),Theorem 6.39 / (6.35),thm:trichotomy / eq:displacement-numerator
+Dulac/Saddle/Endpoint.lean,11,§5.1,§5.1,sec:irrational-direct-proof-passage-theorem
+Dulac/Saddle/Equation.lean,23,(5.4)–(5.6),(5.2) / (5.5) / (5.6),eq:irrational-field / eq:perturbation / eq:majorant
+Dulac/Saddle/FinitePreparation.lean,8,Lemma 2.13,Lemma 4.14,lem:finite-preparation
+Dulac/Saddle/FinitePreparation.lean,74,(2.10),(4.10),eq:finite-dulac
+Dulac/Saddle/FinitePreparation.lean,93,(2.13),(4.17),eq:original-saddle
+Dulac/Saddle/Integration.lean,98,(5.9),(5.9),eq:uniform-time
+Dulac/Saddle/Irrational.lean,31,(5.2),(5.3),eq:irrational-germ
+Dulac/Saddle/Irrational.lean,49,(5.3),(5.4),eq:marked-irrational
+Dulac/Saddle/Irrational.lean,72,Proposition 5.1,Proposition 5.1,prop:irrational-passage
+Dulac/Saddle/Marking.lean,172,(5.3),(5.4),eq:marked-irrational
+Dulac/Saddle/Modes.lean,13,§5.1,§5.1,sec:irrational-direct-proof-passage-theorem
+Dulac/Saddle/Normalization.lean,12,§5.1,§5.1,sec:irrational-direct-proof-passage-theorem
+Dulac/Saddle/Passage.lean,10,(5.5),(5.5),eq:perturbation
+Dulac/Saddle/Passage.lean,77,(5.2),(5.3),eq:irrational-germ
+Dulac/SaddleNode/Strong.lean,8,§2.7,§4.12,sec:passages-complete-saddle-node-factor
+Dulac/Scales/Actions.lean,8,§6.2,§6.3,sec:word-records
+Dulac/Scales/Bounded.lean,9,Theorem 6.7,Theorem 6.9,thm:compensation
+Dulac/Scales/Compare.lean,7,§6.2,§6.2,sec:words-ordering-actions-transporting-all
+Dulac/Scales/Equation.lean,9,(6.33),(6.24),eq:inverse-implicit
+Dulac/Scales/Logs.lean,8,(6.1),(6.1),eq:scale-order
+Dulac/Scales/Neutral.lean,8,Lemma 6.20,Lemma 6.27,lem:saddle-source
+Dulac/Scales/Shear.lean,7,Lemma 6.3,Lemma 6.4,lem:monomial-chart
+Dulac/Surface/Global.lean,7,§7.3,§7.3,sec:compactification-resolving-real-singularities
+Dulac/Surface/Limit.lean,9,§§7–8.3,§§7–8.3,sec:compactification / sec:limits-limit-is-finite-graph
+Dulac/TimeChange.lean,11,Lemma 7.1,Lemma 7.1,lem:affine-saturation
+Dulac/TimeChange.lean,38,Lemma 7.1,Lemma 7.1,lem:affine-saturation
+Dulac/TimeChange.lean,52,Theorem 1.1,Theorem 1.1,thm:dulac
+Dulac/Trajectory.lean,10,Theorem 1.1,Theorem 1.1,thm:dulac
+scripts/Audit.lean,10,Theorem 1.1,Theorem 1.1,thm:dulac
