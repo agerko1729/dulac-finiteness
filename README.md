@@ -9,6 +9,8 @@ bound in terms of degree.
 
 **Manuscript** · [Read the PDF](manuscript/paper.pdf) · [LaTeX source](manuscript/paper.tex) · [Abstract, build instructions and proof guide](manuscript/README.md)
 
+**Palomar** · [PALOMAR-2026-12-15-000072, version 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000072&version=1) registers the Lean theorem at [`a907dbd`](https://github.com/agerko1729/dulac-finiteness/tree/a907dbd98ab35dcbb78eade4029bd3110484548b). The manuscript linked above was added later.
+
 ```lean
 import Dulac
 
